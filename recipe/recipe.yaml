@@ -1,5 +1,5 @@
 context:
-  version: "0.1.0"
+  version: "0.2.0"
 
 package:
   name: magicjar
@@ -7,10 +7,10 @@ package:
 
 source:
   url: https://github.com/clintval/magicjar/archive/refs/tags/${{ version }}.tar.gz
-  sha256: 88666ee75fc795c5fe2b83a3e0a2151e0a7f375f3c1cbe1f36bc879ec2aa6b8f
+  sha256: 5327608afd44d489f6bc95228f8d21dd826f28edb3b64d1a0732b84d059f31a3
 
 build:
-  number: 1
+  number: 0
   # magicjar writes a POSIX shell preamble and marks the result executable, so
   # it only makes sense on Unix.
   skip:
