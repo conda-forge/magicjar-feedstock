@@ -1,5 +1,5 @@
 context:
-  version: "0.2.0"
+  version: "0.3.0"
 
 package:
   name: magicjar
@@ -7,7 +7,7 @@ package:
 
 source:
   url: https://github.com/clintval/magicjar/archive/refs/tags/${{ version }}.tar.gz
-  sha256: 5327608afd44d489f6bc95228f8d21dd826f28edb3b64d1a0732b84d059f31a3
+  sha256: f61dbbbd8598bfa9d5dbf6960aeb41846fc082a588c8a3f931b6a9af44737d7d
 
 build:
   number: 0
